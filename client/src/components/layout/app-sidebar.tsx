@@ -35,7 +35,7 @@ export function AppSidebar() {
           <Building2 className="w-5 h-5 text-primary-foreground" />
         </div>
         <span className="font-display font-bold text-xl tracking-tight text-foreground">
-          Softgan
+          Universal Technical Business
         </span>
       </SidebarHeader>
       <SidebarContent className="px-2 py-4">

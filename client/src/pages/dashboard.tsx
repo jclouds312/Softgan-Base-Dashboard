@@ -33,8 +33,8 @@ export default function Dashboard() {
     <Shell>
       <div className="space-y-8">
         <div>
-          <h1 className="text-3xl font-display font-bold tracking-tight text-foreground">Dashboard</h1>
-          <p className="text-muted-foreground mt-1">Welcome back. Here's what's happening today.</p>
+          <h1 className="text-3xl font-display font-bold tracking-tight text-foreground">Technical Business CRM</h1>
+          <p className="text-muted-foreground mt-1">Universal Version. Managed with precision and technical expertise.</p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
